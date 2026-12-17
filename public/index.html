@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Главная — Вектор</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/backend.css">
+<script type="module" src="script.js">
+</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="header">
+<div class="container header__inner">
+<a class="logo" href="index.html">◈ Вектор</a>
+<button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+<span class="burger__line">
+</span>
+<span class="burger__line">
+</span>
+<span class="burger__line">
+</span>
+</button>
+<nav aria-label="Основная навигация">
+<ul class="nav__list" id="main-nav">
+<li>
+<a class="nav__link nav__link_active" aria-current="page" href="index.html">Главная</a>
+</li>
+<li>
+<a class="nav__link" href="courses.html">Курсы</a>
+</li>
+<li>
+<a class="nav__link" href="about.html">О школе</a>
+</li>
+<li>
+<a class="nav__link" href="contacts.html">Контакты</a>
+</li>
+</ul>
+</nav>
+<div class="header__actions">
+<button class="button button_theme_yellow" data-open="login-dialog">Войти</button>
+<button class="button" data-open="register-dialog">Начать учиться →</button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="section hero" aria-label="Направления обучения">
+  <div class="container" id="hero-slider">
+    <div class="split" data-slide>
+      <div>
+<h1>Откройте новые возможности с Вектором</h1>
+<p>Осваивайте востребованные навыки вместе с преподавателями онлайн-школы.</p>
+<a class="button" href="courses.html">Начать обучение →</a>
+</div>
+      <img class="visual" src="img/study.svg" alt="Экран образовательной платформы" width="600" height="400">
+    </div>
+    <div class="split" data-slide hidden>
+      <div>
+<h2 class="slide-title">Создайте свой первый сайт</h2>
+<p>Освойте HTML, CSS и JavaScript на практических заданиях.</p>
+<a class="button" href="courses.html#code">Курсы программирования →</a>
+</div>
+      <img class="visual" src="img/code.svg" alt="Работа над кодом" width="600" height="400">
+    </div>
+    <div class="split" data-slide hidden>
+      <div>
+<h2 class="slide-title">От идеи до макета</h2>
+<p>Изучайте Figma, дизайн интерфейсов, композицию и типографику.</p>
+<a class="button" href="courses.html#design">Курсы дизайна →</a>
+</div>
+      <img class="visual" src="img/design.svg" alt="Макет интерфейса" width="600" height="400">
+    </div>
+    <div class="slider-controls">
+      <button class="button button_theme_yellow" type="button" id="slide-prev" aria-label="Предыдущий слайд">←</button>
+      <span id="slide-position" role="status">1 / 3</span>
+      <button class="button button_theme_yellow" type="button" id="slide-next" aria-label="Следующий слайд">→</button>
+    </div>
+  </div>
+</section>
+<section class="section  ">
+<div class="container split ">
+<div>
+<h2>Обучение на <span class="mark">практике</span>
+</h2>
+<p>Изучайте теорию и закрепляйте знания в собственных проектах.</p>
+<a class="button" href="courses.html">Наши курсы →</a>
+</div>
+<img class="visual " src="img/code.svg" alt="Учебный проект" width="600" height="400">
+</div>
+</section>
+<section class="section  ">
+<div class="container split split_reverse">
+<img class="visual visual_orbit" src="img/orbit.svg" alt="Схема учебного сообщества" width="600" height="400">
+<div>
+<h2>Учитесь <span class="mark">вместе</span>
+</h2>
+<p>Общайтесь с наставниками и другими учениками.</p>
+<a class="button" href="about.html">О школе →</a>
+</div>
+</div>
+</section>
+<section class="section  ">
+<div class="container split ">
+<div>
+<h2>Ваш удобный <span class="mark">график</span>
+</h2>
+<p>Совмещайте обучение с повседневными делами.</p>
+<a class="button" href="about.html">Подробнее →</a>
+</div>
+<img class="visual " src="img/study.svg" alt="Личный кабинет ученика" width="600" height="400">
+</div>
+</section>
+<section class="section section_center">
+<div class="container">
+<h2>Выберите свой <span class="mark">тариф</span>
+</h2>
+<div class="cards">
+<article class="card ">
+<h3>Старт</h3>
+<p>Бесплатно</p>
+<ul>
+<li>Вводные уроки</li>
+<li>Учебные материалы</li>
+</ul>
+<a class="button" href="courses.html">Попробовать →</a>
+</article>
+<article class="card card_featured">
+<h3>Практика</h3>
+<p>4 900 ₽ / курс</p>
+<ul>
+<li>Все уроки курса</li>
+<li>Проверка заданий</li>
+<li>Обратная связь</li>
+</ul>
+<a class="button" href="courses.html">Выбрать →</a>
+</article>
+<article class="card ">
+<h3>Профи</h3>
+<p>9 900 ₽ / курс</p>
+<ul>
+<li>Индивидуальные консультации</li>
+<li>Итоговый проект</li>
+</ul>
+<a class="button" href="courses.html">Выбрать →</a>
+</article>
+</div>
+</div>
+</section>
+<section class="section section_theme_dark section_center">
+<div class="container">
+<h2>Учитесь <span class="mark">где угодно</span>
+</h2>
+<p class="section__intro">Все материалы доступны онлайн. Выбирайте удобное время и двигайтесь в своём темпе.</p>
+<a class="button" href="courses.html">Выбрать курс →</a>
+</div>
+</section>
+<section class="section  ">
+<div class="container split ">
+<div>
+<h2>Ваши данные <span class="mark">под контролем</span>
+</h2>
+<p>В учебной версии формы не передают данные на сервер.</p>
+<a class="button" href="contacts.html">Связаться →</a>
+</div>
+<img class="visual visual_orbit" src="img/orbit.svg" alt="Схема взаимодействия" width="600" height="400">
+</div>
+</section>
+<section class="section section_center">
+<div class="container">
+<h2>Наши направления</h2>
+<div class="partners">
+<span>Разработка</span>
+<span>Дизайн</span>
+<span>Языки</span>
+</div>
+</div>
+</section>
+<section class="section section_theme_dark ">
+<div class="container split split_reverse">
+<img class="visual visual_orbit" src="img/orbit.svg" alt="Схема учебных инструментов" width="600" height="400">
+<div>
+<h2>Инструменты для вашего развития</h2>
+<p>Работайте с редакторами кода, графическими инструментами и интерактивными упражнениями.</p>
+<a class="button" href="courses.html">К курсам →</a>
+</div>
+</div>
+</section>
+<section class="section section_center">
+<div class="container">
+<h2>Что говорят <span class="mark">ученики</span>
+</h2>
+<p>Примеры отзывов для учебного макета.</p>
+<div class="cards">
+<article class="card ">
+<h3>Анна</h3>
+<p>«Удобно заниматься в своём темпе».</p>
+</article>
+<article class="card card_theme_blue">
+<h3>Илья</h3>
+<p>«Практические задания помогли разобраться в теме».</p>
+</article>
+<article class="card card_theme_blue">
+<h3>Мария</h3>
+<p>«Понравилась понятная структура уроков».</p>
+</article>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+<div class="footer__grid">
+<div>
+<a class="logo" href="index.html">◈ Вектор</a>
+<p>Образование без границ. Учебный проект онлайн-школы.</p>
+</div>
+<div>
+<strong>Разделы</strong>
+<nav aria-label="Навигация в подвале">
+<ul class="footer__links">
+<li>
+<a class="nav__link nav__link_active" aria-current="page" href="index.html">Главная</a>
+</li>
+<li>
+<a class="nav__link" href="courses.html">Курсы</a>
+</li>
+<li>
+<a class="nav__link" href="about.html">О школе</a>
+</li>
+<li>
+<a class="nav__link" href="contacts.html">Контакты</a>
+</li>
+</ul>
+</nav>
+</div>
+<div>
+<strong>Контакты</strong>
+<address>Москва, ул. Тверская, 12<br>
+<a href="mailto:info@example.com">info@example.com</a>
+</address>
+</div>
+<div>
+<h3>Начните сегодня</h3>
+<p>Выберите своё направление.</p>
+<a class="button" href="courses.html">Смотреть курсы →</a>
+</div>
+</div>
+<div class="footer__bottom">© 2026 Вектор · Лабораторная работа № 3 · Вариант 6 · <a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности ↗</a>
+</div>
+</div>
+</footer>
+<dialog class="dialog" id="login-dialog" aria-labelledby="login-dialog-title">
+<button class="button button_theme_yellow dialog__close" type="button" data-close aria-label="Закрыть">×</button>
+<h2 id="login-dialog-title">Вход</h2>
+<form class="form" id="login" action="/api/login" method="post">
+<div class="form__field">
+<label for="l-email">Электронная почта *</label>
+<input class="form__input" id="l-email" name="email" type="email" maxlength="254" required autocomplete="username">
+</div>
+<div class="form__field">
+<label for="l-password">Пароль *</label>
+<input class="form__input" id="l-password" name="password" type="password" maxlength="128" required autocomplete="current-password">
+</div>
+<div class="form__check">
+<input id="l-remember" name="remember" type="checkbox" >
+<label for="l-remember">Запомнить меня</label>
+</div>
+<button class="button" type="submit">Войти</button>
+<p class="form__status" role="status">
+</p>
+</form>
+</dialog>
+<dialog class="dialog" id="register-dialog" aria-labelledby="register-dialog-title">
+<button class="button button_theme_yellow dialog__close" type="button" data-close aria-label="Закрыть">×</button>
+<h2 id="register-dialog-title">Регистрация</h2>
+<form class="form" id="register" action="/api/register" method="post">
+<div class="form__field">
+<label for="r-username">Имя пользователя *</label>
+<input class="form__input" id="r-username" name="name" type="text" required minlength="3" maxlength="80" autocomplete="name">
+</div>
+<div class="form__field">
+<label for="r-email">Электронная почта *</label>
+<input class="form__input" id="r-email" name="email" type="email" maxlength="254" required autocomplete="email">
+</div>
+<div class="form__field">
+<label for="r-password">Пароль *</label>
+<input class="form__input" id="r-password" name="password" type="password" maxlength="128" required minlength="8" autocomplete="new-password">
+</div>
+<div class="form__field">
+<label for="r-password_confirm">Повторите пароль *</label>
+<input class="form__input" id="r-password_confirm" name="confirm_password" type="password" maxlength="128" required minlength="8" autocomplete="new-password">
+</div>
+<div class="form__check">
+<input id="r-terms" name="terms" type="checkbox" required>
+<label for="r-terms">Согласен с <a href="privacy.html" target="_blank" rel="noopener">политикой конфиденциальности</a> *</label>
+</div>
+<button class="button" type="submit">Зарегистрироваться</button>
+<p class="form__status" role="status">
+</p>
+</form>
+</dialog>
+</body>
+</html>

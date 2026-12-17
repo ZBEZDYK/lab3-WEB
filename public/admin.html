@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Управление — Вектор</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/backend.css">
+  <script type="module" src="admin.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header"><div class="container header__inner">
+    <a class="logo" href="/">◈ Вектор</a>
+    <nav class="button-row" aria-label="Основная навигация"><a href="courses.html">Курсы</a><a href="contacts.html">Контакты</a></nav>
+    <div class="header__actions"></div>
+  </div></header>
+  <main class="section" id="main"><div class="container">
+    <h1>Управление школой</h1>
+    <p id="admin-status" class="form__status" role="status">Загружаем данные…</p>
+    <section class="workspace-panel panel-section" id="admin-courses" hidden>
+      <div class="panel-heading"><h2>Курсы</h2><button class="button" type="button" id="add-course">Добавить курс</button></div>
+      <label for="course-sort">Сортировка</label>
+      <select class="form__input control" id="course-sort">
+        <option value="recent">Сначала новые</option><option value="name">По названию</option>
+        <option value="price_asc">По возрастанию цены</option><option value="price_desc">По убыванию цены</option>
+      </select>
+      <ul class="record-list" id="admin-product-list"></ul>
+    </section>
+    <section class="workspace-panel panel-section" id="admin-accounts" hidden>
+      <h2>Пользователи</h2>
+      <ul class="record-list" id="admin-user-list"></ul>
+    </section>
+    <section class="workspace-panel panel-section">
+      <h2>Обращения</h2>
+      <label for="feedback-filter">Статус</label>
+      <select class="form__input control" id="feedback-filter">
+        <option value="">Все</option><option value="new">Новые</option>
+        <option value="in_progress">В работе</option><option value="resolved">Закрытые</option>
+      </select>
+      <ul class="record-list" id="admin-feedback-list"></ul>
+    </section>
+    <section class="workspace-panel panel-section">
+      <h2>Отзывы о курсах</h2>
+      <label for="review-filter">Статус отзыва</label>
+      <select class="form__input control" id="review-filter">
+        <option value="pending">На модерации</option><option value="published">Опубликованные</option>
+        <option value="rejected">Отклонённые</option><option value="">Все отзывы</option>
+      </select>
+      <p class="form__status" id="admin-review-status" role="status"></p>
+      <ul class="record-list" id="admin-review-list"></ul>
+    </section>
+  </div></main>
+  <dialog class="dialog dialog_wide" id="product-editor" aria-labelledby="editor-title">
+    <button class="button button_theme_yellow dialog__close" type="button" data-close aria-label="Закрыть">×</button>
+    <h2 id="editor-title">Курс</h2>
+    <form class="form" id="product-form">
+      <label class="form__field">Название <input class="form__input" name="name" required minlength="2" maxlength="100"></label>
+      <label class="form__field">Адрес курса <input class="form__input" name="alias" required minlength="2" maxlength="80" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" placeholder="osnovy-figma"></label>
+      <label class="form__field">Категория <select class="form__input" name="category_id" required></select></label>
+      <label class="form__field">Краткое описание <input class="form__input" name="short_description" required minlength="5" maxlength="200"></label>
+      <label class="form__field">Описание <textarea class="form__input" name="description" rows="3" required minlength="5" maxlength="2000"></textarea></label>
+      <div class="form-pair">
+        <label class="form__field">Цена, ₽ <input class="form__input" name="price" type="number" min="0" max="10000000" required></label>
+        <label class="form__field">Длительность, нед. <input class="form__input" name="duration_weeks" type="number" min="1" max="104" required></label>
+      </div>
+      <label class="form__check"><input name="available" type="checkbox" checked> Показывать в каталоге</label>
+      <button class="button" type="submit">Сохранить курс</button>
+      <p class="form__status" role="status"></p>
+    </form>
+  </dialog>
+  <footer class="footer"><div class="container">© 2026 Вектор · <a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности ↗</a></div></footer>
+</body>
+</html>

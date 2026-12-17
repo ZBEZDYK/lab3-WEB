@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Курсы — Вектор</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/backend.css">
+<script type="module" src="script.js">
+</script>
+<script type="module" src="catalog.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="header">
+<div class="container header__inner">
+<a class="logo" href="index.html">◈ Вектор</a>
+<button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+<span class="burger__line">
+</span>
+<span class="burger__line">
+</span>
+<span class="burger__line">
+</span>
+</button>
+<nav aria-label="Основная навигация">
+<ul class="nav__list" id="main-nav">
+<li>
+<a class="nav__link" href="index.html">Главная</a>
+</li>
+<li>
+<a class="nav__link nav__link_active" aria-current="page" href="courses.html">Курсы</a>
+</li>
+<li>
+<a class="nav__link" href="about.html">О школе</a>
+</li>
+<li>
+<a class="nav__link" href="contacts.html">Контакты</a>
+</li>
+</ul>
+</nav>
+<div class="header__actions">
+<button class="button button_theme_yellow" type="button" data-open="cart-dialog">Корзина <span id="cart-count">0</span>
+</button>
+<button class="button button_theme_yellow" data-open="login-dialog">Войти</button>
+<button class="button" data-open="register-dialog">Начать учиться →</button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="section  hero">
+<div class="container split ">
+<div>
+<h1>Курсы для <span class="mark">вашего будущего</span>
+</h1>
+<p>Найдите программу по названию или выберите направление.</p>
+<a class="button" href="#catalog">К каталогу →</a>
+</div>
+<img class="visual " src="img/study.svg" alt="Каталог обучения" width="600" height="400">
+</div>
+</section>
+<section class="section" id="catalog">
+  <div class="container">
+    <h2>Каталог курсов</h2>
+    <form class="form form_inline" id="course-search" action="/api/search" method="get" role="search">
+      <label for="course-query">Поиск по названию и описанию</label>
+      <input class="form__input" id="course-query" name="q" type="search" maxlength="100" required>
+      <button class="button" type="submit">Найти</button>
+      <button class="button button_theme_yellow" id="reset-search" type="button">Все курсы</button>
+    </form>
+    <p class="form__status" id="catalog-status" role="status">Загружаем курсы…</p>
+    <nav class="category-nav" id="category-navigation" aria-label="Категории">
+</nav>
+    <div id="course-list">
+</div>
+  </div>
+</section>
+<section class="section" id="schedule">
+<div class="container">
+  <h2>Длительность и стоимость</h2>
+  <div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th scope="col">Курс</th>
+<th scope="col">Длительность</th>
+<th scope="col">Цена</th>
+</tr>
+</thead>
+  <tbody id="schedule-body">
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="section section_theme_dark section_center">
+<div class="container">
+<h2>Учитесь <span class="mark">где угодно</span>
+</h2>
+<p class="section__intro">Все материалы доступны онлайн. Выбирайте удобное время и двигайтесь в своём темпе.</p>
+<a class="button" href="courses.html">Выбрать курс →</a>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+<div class="footer__grid">
+<div>
+<a class="logo" href="index.html">◈ Вектор</a>
+<p>Образование без границ. Учебный проект онлайн-школы.</p>
+</div>
+<div>
+<strong>Разделы</strong>
+<nav aria-label="Навигация в подвале">
+<ul class="footer__links">
+<li>
+<a class="nav__link" href="index.html">Главная</a>
+</li>
+<li>
+<a class="nav__link nav__link_active" aria-current="page" href="courses.html">Курсы</a>
+</li>
+<li>
+<a class="nav__link" href="about.html">О школе</a>
+</li>
+<li>
+<a class="nav__link" href="contacts.html">Контакты</a>
+</li>
+</ul>
+</nav>
+</div>
+<div>
+<strong>Контакты</strong>
+<address>Москва, ул. Тверская, 12<br>
+<a href="mailto:info@example.com">info@example.com</a>
+</address>
+</div>
+<div>
+<h3>Начните сегодня</h3>
+<p>Выберите своё направление.</p>
+<a class="button" href="courses.html">Смотреть курсы →</a>
+</div>
+</div>
+<div class="footer__bottom">© 2026 Вектор · Лабораторная работа № 3 · Вариант 6 · <a href="privacy.html" target="_blank" rel="noopener">Политика конфиденциальности ↗</a>
+</div>
+</div>
+</footer>
+<dialog class="dialog" id="login-dialog" aria-labelledby="login-dialog-title">
+<button class="button button_theme_yellow dialog__close" type="button" data-close aria-label="Закрыть">×</button>
+<h2 id="login-dialog-title">Вход</h2>
+<form class="form" id="login" action="/api/login" method="post">
+<div class="form__field">
+<label for="l-email">Электронная почта *</label>
+<input class="form__input" id="l-email" name="email" type="email" maxlength="254" required autocomplete="username">
+</div>
+<div class="form__field">
+<label for="l-password">Пароль *</label>
+<input class="form__input" id="l-password" name="password" type="password" maxlength="128" required autocomplete="current-password">
+</div>
+<div class="form__check">
+<input id="l-remember" name="remember" type="checkbox" >
+<label for="l-remember">Запомнить меня</label>
+</div>
+<button class="button" type="submit">Войти</button>
+<p class="form__status" role="status">
+</p>
+</form>
+</dialog>
+<dialog class="dialog" id="register-dialog" aria-labelledby="register-dialog-title">
+<button class="button button_theme_yellow dialog__close" type="button" data-close aria-label="Закрыть">×</button>
+<h2 id="register-dialog-title">Регистрация</h2>
+<form class="form" id="register" action="/api/register" method="post">
+<div class="form__field">
+<label for="r-username">Имя пользователя *</label>
+<input class="form__input" id="r-username" name="name" type="text" required minlength="3" maxlength="80" autocomplete="name">
+</div>
+<div class="form__field">
+<label for="r-email">Электронная почта *</label>
+<input class="form__input" id="r-email" name="email" type="email" maxlength="254" required autocomplete="email">
+</div>
+<div class="form__field">
+<label for="r-password">Пароль *</label>
+<input class="form__input" id="r-password" name="password" type="password" maxlength="128" required minlength="8" autocomplete="new-password">
+</div>
+<div class="form__field">
+<label for="r-password_confirm">Повторите пароль *</label>
+<input class="form__input" id="r-password_confirm" name="confirm_password" type="password" maxlength="128" required minlength="8" autocomplete="new-password">
+</div>
+<div class="form__check">
+<input id="r-terms" name="terms" type="checkbox" required>
+<label for="r-terms">Согласен с <a href="privacy.html" target="_blank" rel="noopener">политикой конфиденциальности</a> *</label>
+</div>
+<button class="button" type="submit">Зарегистрироваться</button>
+<p class="form__status" role="status">
+</p>
+</form>
+</dialog>
+<dialog class="dialog dialog_wide" id="course-dialog" aria-labelledby="course-title">
+  <button class="button button_theme_yellow dialog__close" type="button" data-close aria-label="Закрыть">×</button>
+  <h2 id="course-title">О курсе</h2>
+<div id="course-details">
+</div>
+  <section class="course-reviews" id="course-reviews" aria-labelledby="review-heading" hidden>
+    <h3 id="review-heading" tabindex="-1">Отзывы о курсе</h3>
+    <ul class="record-list" id="course-review-list"></ul>
+    <p class="form__status" id="review-list-status" role="status"></p>
+    <button class="button button_theme_yellow" id="review-login" type="button" hidden>Войти, чтобы написать отзыв</button>
+    <div id="review-editor" hidden>
+      <h4 id="review-editor-heading">Написать отзыв</h4>
+      <p class="notice" id="own-review-status"></p>
+      <form class="form" id="review-form" aria-labelledby="review-editor-heading">
+        <label class="form__field">Оценка курса
+          <select class="form__input control" name="rating" required>
+            <option value="">Выберите оценку</option>
+            <option value="5">5</option><option value="4">4</option><option value="3">3</option>
+            <option value="2">2</option><option value="1">1</option>
+          </select>
+        </label>
+        <label class="form__field">Текст отзыва
+          <textarea class="form__input" name="message" rows="4" minlength="10" maxlength="2000" required></textarea>
+        </label>
+        <p class="notice">После проверки отзыв появится в карточке курса вместе с вашим именем.</p>
+        <button class="button" type="submit">Отправить отзыв</button>
+        <p class="form__status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</dialog>
+<dialog class="dialog dialog_wide" id="cart-dialog" aria-labelledby="cart-title">
+  <button class="button button_theme_yellow dialog__close" type="button" data-close aria-label="Закрыть">×</button>
+  <h2 id="cart-title">Корзина курсов</h2>
+<div id="cart-items">
+</div>
+  <p id="cart-total">
+</p>
+<button class="button" id="order-button" type="button">Оформить заявку</button>
+  <p class="form__status" id="cart-status" role="status">
+</p>
+</dialog>
+</body>
+</html>

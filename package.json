@@ -1,0 +1,11 @@
+{
+  "name": "vector-lab3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.7.0" },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "setup": "node server/setup.mjs"
+  }
+}
